@@ -1,8 +1,8 @@
 {
-  "version": "0.6.1",
-  "datei": "app-0.6.1.asar",
-  "sha256": "da2df6e42fd7a1ae5ef08b63752e23b4ff8e3324a69b80816677cf826d4ccc53",
+  "version": "0.7.0",
+  "datei": "app-0.7.0.asar",
+  "sha256": "b39884ad395f0f05a51f3f14ea05442347ecb36a05395399b586194720c5dade",
   "electron": "33.4.11",
-  "datum": "2026-12-04T18:42:41.533Z",
-  "notizen": "CPU-Punkte geeicht"
+  "datum": "2026-12-04T19:00:12.171Z",
+  "notizen": "Volle Mission: sichtbarer Benchmark mit 3D-Szene, Kachel-Raytracer, Speicher-Kurven und Ausdauertest"
 }
