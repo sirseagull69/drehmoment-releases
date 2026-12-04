@@ -1,8 +1,8 @@
 {
-  "version": "0.3.1",
-  "datei": "app-0.3.1.asar",
-  "sha256": "b0ae9b1640719dab8d885efe043a8bf8b98d87ef4aef3e3b810b8f0997523846",
+  "version": "0.3.2",
+  "datei": "app-0.3.2.asar",
+  "sha256": "6ce227c80304bd6fa1aa4828c489a4e3124e229d1b58db3d9ce891373d0f230a",
   "electron": "33.4.11",
-  "datum": "2026-12-04T17:06:31.572Z",
-  "notizen": "Punkte neu geeicht, Laufwerk live, GPU-Anzeige stabiler"
+  "datum": "2026-12-04T17:10:03.605Z",
+  "notizen": "Update-Austausch repariert (kein schwarzes Fenster mehr)"
 }
