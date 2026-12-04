@@ -1,8 +1,8 @@
 {
-  "version": "0.8.1",
-  "datei": "app-0.8.1.asar",
-  "sha256": "5fe3ecccc3a87049982205fc66cb4f1037098166341b79c39d7ce2e1be11c99d",
+  "version": "0.9.0",
+  "datei": "app-0.9.0.asar",
+  "sha256": "c12d5eecd8cb44eee588fd93e3da0590dc367565083d2405e41482f5beaf1d4a",
   "electron": "33.4.11",
-  "datum": "2026-12-04T20:14:58.430Z",
-  "notizen": "Spiele-Schätzung nach der Mission, Vergleich aufgeräumt"
+  "datum": "2026-12-04T20:27:14.431Z",
+  "notizen": "Neu: Autopilot übertaktet NVIDIA-Grafikkarten automatisch (Testphase)"
 }
