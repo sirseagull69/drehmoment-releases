@@ -1,8 +1,8 @@
 {
-  "version": "0.4.3",
-  "datei": "app-0.4.3.asar",
-  "sha256": "fb64ce81450f2fb7061e580cec408b79e8425172d6a50c5e718035c61013405e",
+  "version": "0.5.0",
+  "datei": "app-0.5.0.asar",
+  "sha256": "67956216e161c33f16ace75aec143fdb65ae0ca99f5a9c1214592a11392313f2",
   "electron": "33.4.11",
-  "datum": "2026-12-04T17:41:37.917Z",
-  "notizen": "CPU-Temperatur über Core Temp"
+  "datum": "2026-12-04T18:03:57.331Z",
+  "notizen": "Neuer Grafik-Test (WebGPU, GFLOPS), Mac-Feinschliff"
 }
