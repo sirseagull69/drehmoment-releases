@@ -1,8 +1,8 @@
 {
-  "version": "0.3.0",
-  "datei": "app-0.3.0.asar",
-  "sha256": "21fca8228384c075e858ba00cbfcb378118e16d43e91188a92c59a73f57e473e",
+  "version": "0.3.1",
+  "datei": "app-0.3.1.asar",
+  "sha256": "b0ae9b1640719dab8d885efe043a8bf8b98d87ef4aef3e3b810b8f0997523846",
   "electron": "33.4.11",
-  "datum": "2026-12-04T16:48:24.532Z",
-  "notizen": "Auto-Update, Temperaturen über LibreHardwareMonitor"
+  "datum": "2026-12-04T17:06:31.572Z",
+  "notizen": "Punkte neu geeicht, Laufwerk live, GPU-Anzeige stabiler"
 }
