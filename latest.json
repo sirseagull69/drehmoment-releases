@@ -1,8 +1,8 @@
 {
-  "version": "0.4.2",
-  "datei": "app-0.4.2.asar",
-  "sha256": "58eb0b936bc6ebd1856f45a5f1c8ca0ff26620ae4ba3de7f300ed21e41b76bb4",
+  "version": "0.4.3",
+  "datei": "app-0.4.3.asar",
+  "sha256": "fb64ce81450f2fb7061e580cec408b79e8425172d6a50c5e718035c61013405e",
   "electron": "33.4.11",
-  "datum": "2026-12-04T17:40:10.153Z",
-  "notizen": "Loader-Fix: heruntergeladene Updates werden jetzt gestartet"
+  "datum": "2026-12-04T17:41:37.917Z",
+  "notizen": "CPU-Temperatur über Core Temp"
 }
