@@ -1,8 +1,8 @@
 {
-  "version": "0.5.2",
-  "datei": "app-0.5.2.asar",
-  "sha256": "90f35fb3097ebd7d9e1362f7d61417c03bae898c55826c6cda22f8c69110f3be",
+  "version": "0.5.3",
+  "datei": "app-0.5.3.asar",
+  "sha256": "6e9af3bd05b8ab591718e6611b7c852d0e034050c64efb0fd7e8fd7b4b552bfe",
   "electron": "33.4.11",
-  "datum": "2026-12-04T18:24:06.577Z",
-  "notizen": "Laptops: Grafik-Test nutzt die starke Grafikkarte"
+  "datum": "2026-12-04T18:34:31.741Z",
+  "notizen": "CPU-Test: Aufwärmen, gemeinsamer Start aller Kerne, höhere Priorität"
 }
