@@ -1,8 +1,8 @@
 {
-  "version": "0.6.0",
-  "datei": "app-0.6.0.asar",
-  "sha256": "845892ff8e6dd7c0abe682f3e32ca748d06dcf2cb64b14dcaab6c61f87fa6ab1",
+  "version": "0.6.1",
+  "datei": "app-0.6.1.asar",
+  "sha256": "da2df6e42fd7a1ae5ef08b63752e23b4ff8e3324a69b80816677cf826d4ccc53",
   "electron": "33.4.11",
-  "datum": "2026-12-04T18:38:27.485Z",
-  "notizen": "CPU-Test ohne Speicher-Allokation (skaliert jetzt sauber über alle Kerne), Rohwerte werden mitgespeichert"
+  "datum": "2026-12-04T18:42:41.533Z",
+  "notizen": "CPU-Punkte geeicht"
 }
