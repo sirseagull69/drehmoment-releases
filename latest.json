@@ -1,8 +1,8 @@
 {
-  "version": "0.3.2",
-  "datei": "app-0.3.2.asar",
-  "sha256": "6ce227c80304bd6fa1aa4828c489a4e3124e229d1b58db3d9ce891373d0f230a",
+  "version": "0.3.3",
+  "datei": "app-0.3.3.asar",
+  "sha256": "c72c8eb2af410e1203a5b9609c1d8ef892e9358c461fd13de92f133303f0f75b",
   "electron": "33.4.11",
-  "datum": "2026-12-04T17:10:03.605Z",
-  "notizen": "Update-Austausch repariert (kein schwarzes Fenster mehr)"
+  "datum": "2026-12-04T17:18:40.586Z",
+  "notizen": "Mac-Unterstützung (Benchmark & Vergleich)"
 }
