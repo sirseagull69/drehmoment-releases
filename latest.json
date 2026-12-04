@@ -1,8 +1,8 @@
 {
-  "version": "0.5.1",
-  "datei": "app-0.5.1.asar",
-  "sha256": "adb848a14b2a7bf9a8fb9ed8ee3dee03442a73a5e2bf7505c9dc631df996ab4f",
+  "version": "0.5.2",
+  "datei": "app-0.5.2.asar",
+  "sha256": "90f35fb3097ebd7d9e1362f7d61417c03bae898c55826c6cda22f8c69110f3be",
   "electron": "33.4.11",
-  "datum": "2026-12-04T18:18:24.738Z",
-  "notizen": "Grafik-Punkte logarithmisch (fair für alle Klassen)"
+  "datum": "2026-12-04T18:24:06.577Z",
+  "notizen": "Laptops: Grafik-Test nutzt die starke Grafikkarte"
 }
