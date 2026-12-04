@@ -1,8 +1,8 @@
 {
-  "version": "0.5.0",
-  "datei": "app-0.5.0.asar",
-  "sha256": "67956216e161c33f16ace75aec143fdb65ae0ca99f5a9c1214592a11392313f2",
+  "version": "0.5.1",
+  "datei": "app-0.5.1.asar",
+  "sha256": "adb848a14b2a7bf9a8fb9ed8ee3dee03442a73a5e2bf7505c9dc631df996ab4f",
   "electron": "33.4.11",
-  "datum": "2026-12-04T18:03:57.331Z",
-  "notizen": "Neuer Grafik-Test (WebGPU, GFLOPS), Mac-Feinschliff"
+  "datum": "2026-12-04T18:18:24.738Z",
+  "notizen": "Grafik-Punkte logarithmisch (fair für alle Klassen)"
 }
