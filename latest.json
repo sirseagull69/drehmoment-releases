@@ -1,8 +1,8 @@
 {
-  "version": "0.7.0",
-  "datei": "app-0.7.0.asar",
-  "sha256": "b39884ad395f0f05a51f3f14ea05442347ecb36a05395399b586194720c5dade",
+  "version": "0.7.1",
+  "datei": "app-0.7.1.asar",
+  "sha256": "3bc0101c383e9f54bf305dfeed2b94b144b6683797682bd9ede4c30909f547e3",
   "electron": "33.4.11",
-  "datum": "2026-12-04T19:00:12.171Z",
-  "notizen": "Volle Mission: sichtbarer Benchmark mit 3D-Szene, Kachel-Raytracer, Speicher-Kurven und Ausdauertest"
+  "datum": "2026-12-04T19:03:38.828Z",
+  "notizen": "Zeugnis, Akku-Warnung, zweites Laufwerk wird mitgemessen"
 }
