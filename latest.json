@@ -1,0 +1,8 @@
+{
+  "version": "0.3.0",
+  "datei": "app-0.3.0.asar",
+  "sha256": "21fca8228384c075e858ba00cbfcb378118e16d43e91188a92c59a73f57e473e",
+  "electron": "33.4.11",
+  "datum": "2026-12-04T16:48:24.532Z",
+  "notizen": "Auto-Update, Temperaturen über LibreHardwareMonitor"
+}
