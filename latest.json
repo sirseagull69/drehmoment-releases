@@ -1,8 +1,8 @@
 {
-  "version": "0.3.3",
-  "datei": "app-0.3.3.asar",
-  "sha256": "c72c8eb2af410e1203a5b9609c1d8ef892e9358c461fd13de92f133303f0f75b",
+  "version": "0.4.0",
+  "datei": "app-0.4.0.asar",
+  "sha256": "b7f87d427161d0fa4a54df97b8b30e1f8d683513acf5d036f41cd0834f933533",
   "electron": "33.4.11",
-  "datum": "2026-12-04T17:18:40.586Z",
-  "notizen": "Mac-Unterstützung (Benchmark & Vergleich)"
+  "datum": "2026-12-04T17:26:11.167Z",
+  "notizen": "Neues Update-System: kein Datei-Austausch mehr, Neustart klappt"
 }
