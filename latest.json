@@ -1,8 +1,8 @@
 {
-  "version": "0.7.3",
-  "datei": "app-0.7.3.asar",
-  "sha256": "5e71e5bc15686935d3434b77fc3298da09716ffe93478e9a908defd88541dec6",
+  "version": "0.7.4",
+  "datei": "app-0.7.4.asar",
+  "sha256": "d2f4f107ed8f6f24c91d532083804309f136338979212bc0a0c890225bd39bc4",
   "electron": "33.4.11",
-  "datum": "2026-12-04T19:37:29.419Z",
-  "notizen": "Punkte der Vollen Mission geeicht"
+  "datum": "2026-12-04T19:41:46.655Z",
+  "notizen": "SSD-Test misst jetzt die SSD statt den Speicherbefehl"
 }
