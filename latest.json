@@ -1,8 +1,8 @@
 {
-  "version": "0.7.5",
-  "datei": "app-0.7.5.asar",
-  "sha256": "50fa1c82e85ad7f5f660cf0595d716b5cc9d338685336261818952046711ba60",
+  "version": "0.8.0",
+  "datei": "app-0.8.0.asar",
+  "sha256": "996474452289c30f640b23814921347b9e793f3978d4f8021ce49ce7df3b74c6",
   "electron": "33.4.11",
-  "datum": "2026-12-04T20:04:14.489Z",
-  "notizen": "SSD-Punkte geeicht"
+  "datum": "2026-12-04T20:11:17.087Z",
+  "notizen": "Neu: FPS-Aufnahme für echte Spiele"
 }
