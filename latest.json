@@ -1,8 +1,8 @@
 {
-  "version": "0.12.10",
-  "datei": "app-0.12.10.asar",
-  "sha256": "35fccd3b71d240f7ac89d7564c0472eb97f4dea1c918a10be086b89970991d8b",
+  "version": "0.12.11",
+  "datei": "app-0.12.11.asar",
+  "sha256": "a3614ee3af6a165784b4cdc16e8bd50568668e6beb328f688dd3636f12bbebe6",
   "electron": "33.4.11",
-  "datum": "2026-12-05T15:26:53Z",
-  "notizen": "Bordcheck: auch Startrampe-Spitzen zählen nicht als Temperatur-Problem. Grafikkarten-Lüfter wird angezeigt."
+  "datum": "2026-12-05T15:35:44Z",
+  "notizen": "Lüfter über den eigenen Sensor (in der Gesundheit freischalten). Lesbare Fehlermeldungen, Stufenleiter auf kleinen Bildschirmen."
 }
