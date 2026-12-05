@@ -1,8 +1,8 @@
 {
-  "version": "0.12.26",
-  "datei": "app-0.12.26.asar",
-  "sha256": "6e52a855d23000a820870ed6dcc0248b5fc27984d346b45c8833677eaaa88f0c",
+  "version": "0.12.27",
+  "datei": "app-0.12.27.asar",
+  "sha256": "94494cb573d3c6678f2b3930b19fd901c99a6ec5dd61a640e8c0608d29d4b658",
   "electron": "33.4.11",
-  "datum": "2026-12-05T20:21:58Z",
-  "notizen": "Hardware-Rangliste: Knöpfe und Überschrift repariert."
+  "datum": "2026-12-05T20:24:47Z",
+  "notizen": "Neuer Grafiktest: 2560×1440 mit Lichtern und Leuchteffekten, misst fair für alle Grafikkarten."
 }
