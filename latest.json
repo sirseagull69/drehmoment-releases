@@ -1,8 +1,8 @@
 {
-  "version": "0.12.0",
-  "datei": "app-0.12.0.asar",
-  "sha256": "65e933bdcfc818558a7d3f9f6a6b6e17b2b3dceba83ae5bdfd7f748f37c935ae",
+  "version": "0.12.1",
+  "datei": "app-0.12.1.asar",
+  "sha256": "d09c91989e2e261e8b75cf9ad41eb1c99808f73363f003671131215927d06f1e",
   "electron": "33.4.11",
-  "datum": "2026-12-05T11:41:27.853Z",
-  "notizen": "Neu: Flugschreiber – ein 10-, 30- oder 60-Minuten-Belastungstest für Prozessor, Grafik, Arbeitsspeicher und SSD mit Bericht über alle Engpässe (Drossel, Hitze, Lüfter, Fehler). Dazu findet der Bremsklotz-Finder in der Wartung falsche Monitor-Anschlüsse, PCIe-Bremsen, Resizable BAR und Hintergrund-Fresser."
+  "datum": "2026-12-05T11:46:17.182Z",
+  "notizen": "Die Temperaturkurve auf der Übersicht färbt sich jetzt wie die Skala (türkis, gelb, rot), so siehst du, wann es heiß war. Ringe und Umlaufbahnen der Planeten laufen sauber hinter den Planeten."
 }
