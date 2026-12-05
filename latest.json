@@ -1,8 +1,8 @@
 {
-  "version": "0.10.2",
-  "datei": "app-0.10.2.asar",
-  "sha256": "53907e4bd91dd2ba0177ab2607009b087c9dc9c2327c9cc6598ef3f1c291f8c9",
+  "version": "0.10.3",
+  "datei": "app-0.10.3.asar",
+  "sha256": "3f186cf99a8209b7b1920a519c1335b601dcd01bb8f0dec1473be2cd27f3a74d",
   "electron": "33.4.11",
-  "datum": "2026-12-05T09:06:14.915Z",
-  "notizen": "Neu: alle Seiten im Weltraum-Look – Startrampe, Vergleich, Wartung, Autostart und Aufräumen mit Sternen-Karten, Glow und Animationen"
+  "datum": "2026-12-05T09:15:50.817Z",
+  "notizen": "Neu: Vergleich als Raketen-Flugbahn – jeder PC eine Rakete, du die orange; bei vielen PCs ein Sternenschwarm"
 }
