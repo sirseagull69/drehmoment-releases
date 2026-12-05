@@ -1,8 +1,8 @@
 {
-  "version": "0.12.6",
-  "datei": "app-0.12.6.asar",
-  "sha256": "061216efaaf9b6cab13bd25b52051fd4a01cae05749624e715371aeabadb9c43",
+  "version": "0.12.7",
+  "datei": "app-0.12.7.asar",
+  "sha256": "52a755ec7f3c1eebabe6680f146120684111adccb655725eb00af4fff87d6913",
   "electron": "33.4.11",
-  "datum": "2026-12-05T14:01:39.152Z",
-  "notizen": "Flugschreiber lastet die Grafik auch bei verdecktem Fenster aus, passt sich schwachen Grafikchips an und warnt, wenn die Grafikkarte kaum belastet war."
+  "datum": "2026-12-05T14:37:41.263Z",
+  "notizen": "Flugschreiber misst die Grafik wieder in voller Auflösung und rechnet auch auf Apple-Chips jedes Bild."
 }
