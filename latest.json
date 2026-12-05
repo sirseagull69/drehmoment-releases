@@ -1,8 +1,8 @@
 {
-  "version": "0.10.0",
-  "datei": "app-0.10.0.asar",
-  "sha256": "e60233e0049d099a36dd1d68232a56af2411efc5af2ac625ecf94c1aed6ba814",
+  "version": "0.10.1",
+  "datei": "app-0.10.1.asar",
+  "sha256": "29335381ffe3ab84413d14394780641a42379fd8cb62d18fbb2aa2a2006431d9",
   "electron": "33.4.11",
-  "datum": "2026-12-05T08:50:21.055Z",
-  "notizen": "Neu: Übersicht mit Bewegung, Rakete und Weltraum, ruhigere Live-Werte, fälschungssichere Rangliste"
+  "datum": "2026-12-05T09:03:42.106Z",
+  "notizen": "Neu: CPU-Temperatur ohne Zusatzprogramm (ein Klick auf „freischalten“), kleinere Rakete"
 }
