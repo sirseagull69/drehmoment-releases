@@ -1,8 +1,8 @@
 {
-  "version": "0.12.27",
-  "datei": "app-0.12.27.asar",
-  "sha256": "94494cb573d3c6678f2b3930b19fd901c99a6ec5dd61a640e8c0608d29d4b658",
+  "version": "0.12.28",
+  "datei": "app-0.12.28.asar",
+  "sha256": "fccdc58441893ad647c90a56b162299a54afae4cd69b38ed465da007da818b88",
   "electron": "33.4.11",
-  "datum": "2026-12-05T20:24:47Z",
-  "notizen": "Neuer Grafiktest: 2560×1440 mit Lichtern und Leuchteffekten, misst fair für alle Grafikkarten."
+  "datum": "2026-12-05T20:37:41Z",
+  "notizen": "Live-Globus: natürliches Drehen, Leuchten statt Wiederholung."
 }
