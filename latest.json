@@ -1,8 +1,8 @@
 {
-  "version": "0.12.28",
-  "datei": "app-0.12.28.asar",
-  "sha256": "fccdc58441893ad647c90a56b162299a54afae4cd69b38ed465da007da818b88",
+  "version": "0.12.29",
+  "datei": "app-0.12.29.asar",
+  "sha256": "c07cbedf68ff6d823c903c1ef3986569a96321712873fb38ba4299676e76b439",
   "electron": "33.4.11",
-  "datum": "2026-12-05T20:37:41Z",
-  "notizen": "Live-Globus: natürliches Drehen, Leuchten statt Wiederholung."
+  "datum": "2026-12-05T20:54:03Z",
+  "notizen": "Mission: Bildschirm und Gerät bleiben während des Tests wach."
 }
