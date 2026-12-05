@@ -1,8 +1,8 @@
 {
-  "version": "0.10.4",
-  "datei": "app-0.10.4.asar",
-  "sha256": "0641e133339e8167eb09365b5fab62f13973a4798e6c66da17b36fd694a97a6d",
+  "version": "0.10.5",
+  "datei": "app-0.10.5.asar",
+  "sha256": "9ee7fb70963dd1f25b95f3cb6cdfccd958bcef322203ebc725382d3b6f3f9ad1",
   "electron": "33.4.11",
-  "datum": "2026-12-05T09:53:49.301Z",
-  "notizen": "Neu: Die ganze App ist jetzt ein Weltall – Sterne mit Tiefe, Sternschnuppen, Glas-Karten, weiche Übergänge. Und neuer Bereich „Gesundheit“: Lebensdauer deiner SSDs, Akku, Temperaturverlauf, Hardware-Fehler, Abstürze und Treiberalter auf einen Blick, verständlich erklärt."
+  "datum": "2026-12-05T10:11:34.924Z",
+  "notizen": "Der Weltall-Hintergrund ist jetzt viel sparsamer: kein Weichzeichnen mehr, Sterne bewegen sich nur bei Bewegung, im Akkubetrieb ist der Himmel still. Damit verfälscht die App die Grafikkarten-Last nicht mehr (vor allem auf dem Mac)."
 }
