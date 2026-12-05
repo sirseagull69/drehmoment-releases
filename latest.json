@@ -1,8 +1,8 @@
 {
-  "version": "0.12.7",
-  "datei": "app-0.12.7.asar",
-  "sha256": "52a755ec7f3c1eebabe6680f146120684111adccb655725eb00af4fff87d6913",
+  "version": "0.12.8",
+  "datei": "app-0.12.8.asar",
+  "sha256": "e89da8efed009db74919d585080595647f3c10cf89d6c6f85d52f55efb070b73",
   "electron": "33.4.11",
-  "datum": "2026-12-05T14:37:41.263Z",
-  "notizen": "Flugschreiber misst die Grafik wieder in voller Auflösung und rechnet auch auf Apple-Chips jedes Bild."
+  "datum": "2026-12-05T15:16:56Z",
+  "notizen": "Saubere Leistungskurve im Flugschreiber, Startrampe ohne Überlappung, klare Meldung wenn der Sensor gesperrt ist."
 }
