@@ -1,8 +1,8 @@
 {
-  "version": "0.12.24",
-  "datei": "app-0.12.24.asar",
-  "sha256": "c66b25a813b71b92cc776b52421624f83ff2fc44e9670df3f55ae24318c79589",
+  "version": "0.12.25",
+  "datei": "app-0.12.25.asar",
+  "sha256": "1c7f90d9b9ab558540dc5ca6013c6aa55c2a5ac93c7b6a96e1f6af7343075f82",
   "electron": "33.4.11",
-  "datum": "2026-12-05T19:58:48Z",
-  "notizen": "Neu: Rangliste je CPU und Grafikkarte."
+  "datum": "2026-12-05T20:03:48Z",
+  "notizen": "Orden: Prüfnummer bleibt nach App-Reset gleich (Geräte-ID an Hardware gekoppelt)."
 }
