@@ -1,8 +1,8 @@
 {
-  "version": "0.12.22",
-  "datei": "app-0.12.22.asar",
-  "sha256": "e904a8e22b9a4890c118190e6828f7bdfa8b9073f7dfc7447919a0cbd0fcab63",
+  "version": "0.12.23",
+  "datei": "app-0.12.23.asar",
+  "sha256": "7043cfeb1aa1b59aea635f12aa9a7fdbde33ed224ef03dbf9479e36233063cdc",
   "electron": "33.4.11",
-  "datum": "2026-12-05T19:17:50Z",
-  "notizen": "Neu: drei Missionslängen (Kurz, Standard, Lang) mit eigener Rangliste. Richtige Grafikkarte statt Onboard-Chip."
+  "datum": "2026-12-05T19:57:54Z",
+  "notizen": "Live-Globus: Landung, Wiederholung, Schilder, Drehen. Grafikkarten-Erkennung verbessert."
 }
