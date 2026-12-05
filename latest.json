@@ -1,8 +1,8 @@
 {
-  "version": "0.12.19",
-  "datei": "app-0.12.19.asar",
-  "sha256": "816db95f65683ea11a1cc43db2e8222088c8350824148aa5a435bdbeeeddde61",
+  "version": "0.12.20",
+  "datei": "app-0.12.20.asar",
+  "sha256": "dab2023800ec890e7e5fa2c0d52f9a557c58343df208149af9b1ae956ea60e87",
   "electron": "33.4.11",
-  "datum": "2026-12-05T18:37:58Z",
-  "notizen": "Neu: Orden für deinen PC."
+  "datum": "2026-12-05T18:42:39Z",
+  "notizen": "Startrampe: Speicher und Ausdauer jetzt als Szene mit Satellit und Rakete."
 }
