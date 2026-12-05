@@ -1,8 +1,8 @@
 {
-  "version": "0.12.4",
-  "datei": "app-0.12.4.asar",
-  "sha256": "be5151e00fc690ab75e66361eebe77d3dddb13034b715ca9137f00683f2eed0f",
+  "version": "0.12.5",
+  "datei": "app-0.12.5.asar",
+  "sha256": "92d078c8d3a7495f02127a8cdff6bac7947801037ba9bfa06224d2b9beac567d",
   "electron": "33.4.11",
-  "datum": "2026-12-05T12:48:45.274Z",
-  "notizen": "Flugschreiber lastet die Grafikkarte jetzt ohne Pausen aus, Bericht ohne Fehlalarme, während des Tests keine CPU-Warnung mehr."
+  "datum": "2026-12-05T13:22:04.020Z",
+  "notizen": "Erkennt, wenn die Grafik ohne Grafikkarte (Software) läuft, und nutzt die Grafikkarte trotz Treiber-Sperrliste."
 }
