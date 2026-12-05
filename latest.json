@@ -1,8 +1,8 @@
 {
-  "version": "0.12.14",
-  "datei": "app-0.12.14.asar",
-  "sha256": "930745455d15ff2571e1951ce40bfca35ea7b9ccaabb1bbca1da02c5bca0f96b",
+  "version": "0.12.15",
+  "datei": "app-0.12.15.asar",
+  "sha256": "732d99f55805ce5a7e05c9cfa7a3a9f429dbac7d7754e1c404bf9f6bdb476073",
   "electron": "33.4.11",
-  "datum": "2026-12-05T16:09:19.522Z",
-  "notizen": "Kopfbilder bewegen sich: Satellit kreist, Puls läuft, Sterne funkeln, Raketen schweben. Ring im Bordcheck-Abzeichen hinter dem Planeten."
+  "datum": "2026-12-05T16:35:14Z",
+  "notizen": "Lüfter auch auf Geräten ohne CPU-Temperatur (z. B. neue Ryzen-Laptops)."
 }
