@@ -1,8 +1,8 @@
 {
-  "version": "0.12.15",
-  "datei": "app-0.12.15.asar",
-  "sha256": "732d99f55805ce5a7e05c9cfa7a3a9f429dbac7d7754e1c404bf9f6bdb476073",
+  "version": "0.12.16",
+  "datei": "app-0.12.16.asar",
+  "sha256": "d369528444e62073ef4fab1b1c076b86a38cc8f3ac3e936f2888f69905d0df0b",
   "electron": "33.4.11",
-  "datum": "2026-12-05T16:35:14Z",
-  "notizen": "Lüfter auch auf Geräten ohne CPU-Temperatur (z. B. neue Ryzen-Laptops)."
+  "datum": "2026-12-05T17:15:04Z",
+  "notizen": "Neu: Nachtschicht (Grafikkarte übertakten/undervolten, Test). Lüfter: Pumpe nicht mehr als Hauptwert."
 }
