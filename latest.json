@@ -1,8 +1,8 @@
 {
-  "version": "0.12.17",
-  "datei": "app-0.12.17.asar",
-  "sha256": "50bf65479c9dfe73feef3b8d42512e37fcdf5ecebd2a52b9b212a2a057953775",
+  "version": "0.12.18",
+  "datei": "app-0.12.18.asar",
+  "sha256": "bc89b4522d3b39c426e3527cd4ebdab122dd928d9cfdf737a1ffb84668b44d37",
   "electron": "33.4.11",
-  "datum": "2026-12-05T17:16:39.002Z",
-  "notizen": "Raketen-Spur passt jetzt zur Rakete und schwebt mit."
+  "datum": "2026-12-05T18:32:22Z",
+  "notizen": "Neu: Live-Reiter mit Globus im Vergleich. Ausdauer-Rangliste: freundlicher Text, wenn du allein bist."
 }
