@@ -1,8 +1,8 @@
 {
-  "version": "0.12.1",
-  "datei": "app-0.12.1.asar",
-  "sha256": "d09c91989e2e261e8b75cf9ad41eb1c99808f73363f003671131215927d06f1e",
+  "version": "0.12.2",
+  "datei": "app-0.12.2.asar",
+  "sha256": "5440f6451db331eefbba461b762cf1a8798b692e8db33a072e93b34f3f4a6233",
   "electron": "33.4.11",
-  "datum": "2026-12-05T11:46:17.182Z",
-  "notizen": "Die Temperaturkurve auf der Übersicht färbt sich jetzt wie die Skala (türkis, gelb, rot), so siehst du, wann es heiß war. Ringe und Umlaufbahnen der Planeten laufen sauber hinter den Planeten."
+  "datum": "2026-12-05T11:55:12.151Z",
+  "notizen": "Keine hellen Flächen mehr: Karten, Seitenleiste und Abzeichen sind jetzt dunkel. Im Gesundheits-Detail ist der Text wieder lesbar."
 }
