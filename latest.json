@@ -1,8 +1,8 @@
 {
-  "version": "0.10.1",
-  "datei": "app-0.10.1.asar",
-  "sha256": "29335381ffe3ab84413d14394780641a42379fd8cb62d18fbb2aa2a2006431d9",
+  "version": "0.10.2",
+  "datei": "app-0.10.2.asar",
+  "sha256": "53907e4bd91dd2ba0177ab2607009b087c9dc9c2327c9cc6598ef3f1c291f8c9",
   "electron": "33.4.11",
-  "datum": "2026-12-05T09:03:42.106Z",
-  "notizen": "Neu: CPU-Temperatur ohne Zusatzprogramm (ein Klick auf „freischalten“), kleinere Rakete"
+  "datum": "2026-12-05T09:06:14.915Z",
+  "notizen": "Neu: alle Seiten im Weltraum-Look – Startrampe, Vergleich, Wartung, Autostart und Aufräumen mit Sternen-Karten, Glow und Animationen"
 }
