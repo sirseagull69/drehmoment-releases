@@ -1,8 +1,8 @@
 {
-  "version": "0.12.11",
-  "datei": "app-0.12.11.asar",
-  "sha256": "a3614ee3af6a165784b4cdc16e8bd50568668e6beb328f688dd3636f12bbebe6",
+  "version": "0.12.12",
+  "datei": "app-0.12.12.asar",
+  "sha256": "c6465abf0e24478a036a874f197090052c9c3f8e0e187aab4808f03cd75698f9",
   "electron": "33.4.11",
-  "datum": "2026-12-05T15:35:44Z",
-  "notizen": "Lüfter über den eigenen Sensor (in der Gesundheit freischalten). Lesbare Fehlermeldungen, Stufenleiter auf kleinen Bildschirmen."
+  "datum": "2026-12-05T15:52:49Z",
+  "notizen": "Lüfter freischalten hängt nicht mehr; Temperatur-Verlauf zeigt Alltags-Spitze getrennt vom Belastungstest."
 }
