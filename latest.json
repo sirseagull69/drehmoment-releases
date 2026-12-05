@@ -1,8 +1,8 @@
 {
-  "version": "0.10.5",
-  "datei": "app-0.10.5.asar",
-  "sha256": "9ee7fb70963dd1f25b95f3cb6cdfccd958bcef322203ebc725382d3b6f3f9ad1",
+  "version": "0.11.0",
+  "datei": "app-0.11.0.asar",
+  "sha256": "2b97918dbfe746ebbf9179e80d1f6968b7ffcffcdb7d289f3a39482b7d303b72",
   "electron": "33.4.11",
-  "datum": "2026-12-05T10:11:34.924Z",
-  "notizen": "Der Weltall-Hintergrund ist jetzt viel sparsamer: kein Weichzeichnen mehr, Sterne bewegen sich nur bei Bewegung, im Akkubetrieb ist der Himmel still. Damit verfälscht die App die Grafikkarten-Last nicht mehr (vor allem auf dem Mac)."
+  "datum": "2026-12-05T11:24:37.869Z",
+  "notizen": "Neuer Look „Mission“: Retro-Raumfahrt in Creme und Navy, Seitenleiste, flache Illustrationen auf jeder Seite, und eine Flughöhe zum Durchscrollen mit Wolken, Satelliten und Mond."
 }
