@@ -1,8 +1,8 @@
 {
-  "version": "0.12.13",
-  "datei": "app-0.12.13.asar",
-  "sha256": "8cb6c0187518c422d93b9ba13239246eb0bfaa5354f5771b823b7af927169a14",
+  "version": "0.12.14",
+  "datei": "app-0.12.14.asar",
+  "sha256": "930745455d15ff2571e1951ce40bfca35ea7b9ccaabb1bbca1da02c5bca0f96b",
   "electron": "33.4.11",
-  "datum": "2026-12-05T16:03:32Z",
-  "notizen": "Lüfter aktualisieren sich live; ASUS-Laptops: Lüfter über die ASUS-Schnittstelle (einmal „Lüfter freischalten“)."
+  "datum": "2026-12-05T16:09:19.522Z",
+  "notizen": "Kopfbilder bewegen sich: Satellit kreist, Puls läuft, Sterne funkeln, Raketen schweben. Ring im Bordcheck-Abzeichen hinter dem Planeten."
 }
