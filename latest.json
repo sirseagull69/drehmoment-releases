@@ -1,8 +1,8 @@
 {
-  "version": "0.12.9",
-  "datei": "app-0.12.9.asar",
-  "sha256": "07e43bde7866fdcd80377784cafaec8f7be95f546b853309110d785731d1fe7e",
+  "version": "0.12.10",
+  "datei": "app-0.12.10.asar",
+  "sha256": "35fccd3b71d240f7ac89d7564c0472eb97f4dea1c918a10be086b89970991d8b",
   "electron": "33.4.11",
-  "datum": "2026-12-05T15:23:29Z",
-  "notizen": "Bordcheck: Spitzen aus dem Belastungstest zählen nicht mehr als Temperatur-Problem. SSD und Treiber auch auf Firmen-PCs mit gesperrter PowerShell."
+  "datum": "2026-12-05T15:26:53Z",
+  "notizen": "Bordcheck: auch Startrampe-Spitzen zählen nicht als Temperatur-Problem. Grafikkarten-Lüfter wird angezeigt."
 }
