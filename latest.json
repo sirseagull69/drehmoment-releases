@@ -1,8 +1,8 @@
 {
-  "version": "0.12.2",
-  "datei": "app-0.12.2.asar",
-  "sha256": "5440f6451db331eefbba461b762cf1a8798b692e8db33a072e93b34f3f4a6233",
+  "version": "0.12.3",
+  "datei": "app-0.12.3.asar",
+  "sha256": "e269d3cbfd26e0b43796ca53ac4241c261884c08c4a058456bf938aed1f7c507",
   "electron": "33.4.11",
-  "datum": "2026-12-05T11:55:12.151Z",
-  "notizen": "Keine hellen Flächen mehr: Karten, Seitenleiste und Abzeichen sind jetzt dunkel. Im Gesundheits-Detail ist der Text wieder lesbar."
+  "datum": "2026-12-05T12:22:41.909Z",
+  "notizen": "Hartes Ausschalten zählt nicht mehr als Absturz. Der Flugschreiber lastet die Grafikkarte jetzt richtig aus."
 }
