@@ -1,8 +1,8 @@
 {
-  "version": "0.12.5",
-  "datei": "app-0.12.5.asar",
-  "sha256": "92d078c8d3a7495f02127a8cdff6bac7947801037ba9bfa06224d2b9beac567d",
+  "version": "0.12.6",
+  "datei": "app-0.12.6.asar",
+  "sha256": "061216efaaf9b6cab13bd25b52051fd4a01cae05749624e715371aeabadb9c43",
   "electron": "33.4.11",
-  "datum": "2026-12-05T13:22:04.020Z",
-  "notizen": "Erkennt, wenn die Grafik ohne Grafikkarte (Software) läuft, und nutzt die Grafikkarte trotz Treiber-Sperrliste."
+  "datum": "2026-12-05T14:01:39.152Z",
+  "notizen": "Flugschreiber lastet die Grafik auch bei verdecktem Fenster aus, passt sich schwachen Grafikchips an und warnt, wenn die Grafikkarte kaum belastet war."
 }
