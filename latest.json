@@ -1,8 +1,8 @@
 {
-  "version": "0.12.25",
-  "datei": "app-0.12.25.asar",
-  "sha256": "1c7f90d9b9ab558540dc5ca6013c6aa55c2a5ac93c7b6a96e1f6af7343075f82",
+  "version": "0.12.26",
+  "datei": "app-0.12.26.asar",
+  "sha256": "6e52a855d23000a820870ed6dcc0248b5fc27984d346b45c8833677eaaa88f0c",
   "electron": "33.4.11",
-  "datum": "2026-12-05T20:03:48Z",
-  "notizen": "Orden: Prüfnummer bleibt nach App-Reset gleich (Geräte-ID an Hardware gekoppelt)."
+  "datum": "2026-12-05T20:21:58Z",
+  "notizen": "Hardware-Rangliste: Knöpfe und Überschrift repariert."
 }
