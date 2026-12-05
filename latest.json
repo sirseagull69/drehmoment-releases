@@ -1,8 +1,8 @@
 {
-  "version": "0.10.3",
-  "datei": "app-0.10.3.asar",
-  "sha256": "3f186cf99a8209b7b1920a519c1335b601dcd01bb8f0dec1473be2cd27f3a74d",
+  "version": "0.10.4",
+  "datei": "app-0.10.4.asar",
+  "sha256": "0641e133339e8167eb09365b5fab62f13973a4798e6c66da17b36fd694a97a6d",
   "electron": "33.4.11",
-  "datum": "2026-12-05T09:15:50.817Z",
-  "notizen": "Neu: Vergleich als Raketen-Flugbahn – jeder PC eine Rakete, du die orange; bei vielen PCs ein Sternenschwarm"
+  "datum": "2026-12-05T09:53:49.301Z",
+  "notizen": "Neu: Die ganze App ist jetzt ein Weltall – Sterne mit Tiefe, Sternschnuppen, Glas-Karten, weiche Übergänge. Und neuer Bereich „Gesundheit“: Lebensdauer deiner SSDs, Akku, Temperaturverlauf, Hardware-Fehler, Abstürze und Treiberalter auf einen Blick, verständlich erklärt."
 }
