@@ -1,8 +1,8 @@
 {
-  "version": "0.9.0",
-  "datei": "app-0.9.0.asar",
-  "sha256": "c12d5eecd8cb44eee588fd93e3da0590dc367565083d2405e41482f5beaf1d4a",
+  "version": "0.10.0",
+  "datei": "app-0.10.0.asar",
+  "sha256": "e60233e0049d099a36dd1d68232a56af2411efc5af2ac625ecf94c1aed6ba814",
   "electron": "33.4.11",
-  "datum": "2026-12-04T20:27:14.431Z",
-  "notizen": "Neu: Autopilot übertaktet NVIDIA-Grafikkarten automatisch (Testphase)"
+  "datum": "2026-12-05T08:50:21.055Z",
+  "notizen": "Neu: Übersicht mit Bewegung, Rakete und Weltraum, ruhigere Live-Werte, fälschungssichere Rangliste"
 }
