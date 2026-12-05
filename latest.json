@@ -1,8 +1,8 @@
 {
-  "version": "0.12.29",
-  "datei": "app-0.12.29.asar",
-  "sha256": "c07cbedf68ff6d823c903c1ef3986569a96321712873fb38ba4299676e76b439",
+  "version": "0.12.30",
+  "datei": "app-0.12.30.asar",
+  "sha256": "1a3832dc47eeb71044de2a845566d2c84042fc7afd174cd92aa7caa39abbb63c",
   "electron": "33.4.11",
-  "datum": "2026-12-05T20:54:03Z",
-  "notizen": "Mission: Bildschirm und Gerät bleiben während des Tests wach."
+  "datum": "2026-12-05T21:14:13Z",
+  "notizen": "Neuer Grafiktest (fairer für alle Grafikkarten), Punkte jetzt proportional zur Leistung, Ausdauer max. 100 %."
 }
