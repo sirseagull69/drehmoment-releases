@@ -1,8 +1,8 @@
 {
-  "version": "0.12.3",
-  "datei": "app-0.12.3.asar",
-  "sha256": "e269d3cbfd26e0b43796ca53ac4241c261884c08c4a058456bf938aed1f7c507",
+  "version": "0.12.4",
+  "datei": "app-0.12.4.asar",
+  "sha256": "be5151e00fc690ab75e66361eebe77d3dddb13034b715ca9137f00683f2eed0f",
   "electron": "33.4.11",
-  "datum": "2026-12-05T12:22:41.909Z",
-  "notizen": "Hartes Ausschalten zählt nicht mehr als Absturz. Der Flugschreiber lastet die Grafikkarte jetzt richtig aus."
+  "datum": "2026-12-05T12:48:45.274Z",
+  "notizen": "Flugschreiber lastet die Grafikkarte jetzt ohne Pausen aus, Bericht ohne Fehlalarme, während des Tests keine CPU-Warnung mehr."
 }
