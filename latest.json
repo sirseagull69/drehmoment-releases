@@ -1,8 +1,8 @@
 {
-  "version": "0.12.20",
-  "datei": "app-0.12.20.asar",
-  "sha256": "dab2023800ec890e7e5fa2c0d52f9a557c58343df208149af9b1ae956ea60e87",
+  "version": "0.12.22",
+  "datei": "app-0.12.22.asar",
+  "sha256": "e904a8e22b9a4890c118190e6828f7bdfa8b9073f7dfc7447919a0cbd0fcab63",
   "electron": "33.4.11",
-  "datum": "2026-12-05T18:42:39Z",
-  "notizen": "Startrampe: Speicher und Ausdauer jetzt als Szene mit Satellit und Rakete."
+  "datum": "2026-12-05T19:17:50Z",
+  "notizen": "Neu: drei Missionslängen (Kurz, Standard, Lang) mit eigener Rangliste. Richtige Grafikkarte statt Onboard-Chip."
 }
