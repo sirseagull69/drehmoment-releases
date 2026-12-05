@@ -1,8 +1,8 @@
 {
-  "version": "0.12.8",
-  "datei": "app-0.12.8.asar",
-  "sha256": "e89da8efed009db74919d585080595647f3c10cf89d6c6f85d52f55efb070b73",
+  "version": "0.12.9",
+  "datei": "app-0.12.9.asar",
+  "sha256": "07e43bde7866fdcd80377784cafaec8f7be95f546b853309110d785731d1fe7e",
   "electron": "33.4.11",
-  "datum": "2026-12-05T15:16:56Z",
-  "notizen": "Saubere Leistungskurve im Flugschreiber, Startrampe ohne Überlappung, klare Meldung wenn der Sensor gesperrt ist."
+  "datum": "2026-12-05T15:23:29Z",
+  "notizen": "Bordcheck: Spitzen aus dem Belastungstest zählen nicht mehr als Temperatur-Problem. SSD und Treiber auch auf Firmen-PCs mit gesperrter PowerShell."
 }
