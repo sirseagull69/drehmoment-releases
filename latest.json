@@ -1,8 +1,8 @@
 {
-  "version": "0.12.31",
-  "datei": "app-0.12.31.asar",
-  "sha256": "d64734a4ba6ddd5d254253e7c74842a82aacb9977ca1984b7fb0ebe7b8f95ecd",
+  "version": "0.12.32",
+  "datei": "app-0.12.32.asar",
+  "sha256": "3d3401c5433b0de8c8039304713c98bb4fe655bed58e50060b3fb815a2d78bfe",
   "electron": "33.4.11",
-  "datum": "2026-12-06T09:06:10Z",
-  "notizen": "Ausdauer jetzt mit 6 abwechselnden Stationen statt langer Volllast, Wachhund gegen hängenden CPU-Test, Anzeige des Grafikchips."
+  "datum": "2026-12-06T09:18:29Z",
+  "notizen": "Ausdauer: jede Station hat jetzt ihr eigenes Bild, die Rakete fliegt darunter weiter."
 }
