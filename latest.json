@@ -1,8 +1,8 @@
 {
-  "version": "0.12.33",
-  "datei": "app-0.12.33.asar",
-  "sha256": "8b0bac5a10ee6c781da76b870f4fe66c33103245f2c3ac6765908602e854e79d",
+  "version": "0.12.34",
+  "datei": "app-0.12.34.asar",
+  "sha256": "d80047b8c0eb5af79ea86b67454a33bfd503cb40cf460ee17edab2d5ff9c28e1",
   "electron": "33.4.11",
-  "datum": "2026-12-08T08:49:05Z",
-  "notizen": "Grafiktest: kurze Diagnose am Ende (zählt nicht in die Punkte) – hilft, Grafikkarten fairer zu vergleichen."
+  "datum": "2026-12-08T08:56:53Z",
+  "notizen": "Neues Design: Live-Werte als Planeten-Instrumente, Stufen als Planeten-Treppe, Kopfbild für die Orden, Logbuch an der Startrampe und „Dein Weg nach oben“ in der Wartung."
 }
