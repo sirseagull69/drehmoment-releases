@@ -1,8 +1,8 @@
 {
-  "version": "0.12.32",
-  "datei": "app-0.12.32.asar",
-  "sha256": "3d3401c5433b0de8c8039304713c98bb4fe655bed58e50060b3fb815a2d78bfe",
+  "version": "0.12.33",
+  "datei": "app-0.12.33.asar",
+  "sha256": "8b0bac5a10ee6c781da76b870f4fe66c33103245f2c3ac6765908602e854e79d",
   "electron": "33.4.11",
-  "datum": "2026-12-06T09:18:29Z",
-  "notizen": "Ausdauer: jede Station hat jetzt ihr eigenes Bild, die Rakete fliegt darunter weiter."
+  "datum": "2026-12-08T08:49:05Z",
+  "notizen": "Grafiktest: kurze Diagnose am Ende (zählt nicht in die Punkte) – hilft, Grafikkarten fairer zu vergleichen."
 }
