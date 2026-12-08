@@ -1,8 +1,8 @@
 {
-  "version": "0.12.35",
-  "datei": "app-0.12.35.asar",
-  "sha256": "97d2e55846771b5804dea4f0f259837731e8b31b0e8eb406f46ccf2a8d747abf",
+  "version": "0.12.36",
+  "datei": "app-0.12.36.asar",
+  "sha256": "57c585cf7383488b894471ba243365319b3c5dfc1329ca00c848851b54931050",
   "electron": "33.4.11",
-  "datum": "2026-12-08T11:51:20Z",
-  "notizen": "Neues Design: Vergleich als Raketen-Rennen, Szene beim Flugschreiber, „So läuft deine Nacht“ bei der Nachtschicht und neue Symbole im Bordcheck."
+  "datum": "2026-12-08T12:03:34Z",
+  "notizen": "Neu: Staub-Wächter im Bordcheck. Drehmoment merkt über Wochen, wenn dein PC bei gleicher Arbeit wärmer wird, und sagt dir, wann Putzen dran ist."
 }
