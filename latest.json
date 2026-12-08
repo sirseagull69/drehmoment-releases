@@ -1,8 +1,8 @@
 {
-  "version": "0.12.34",
-  "datei": "app-0.12.34.asar",
-  "sha256": "d80047b8c0eb5af79ea86b67454a33bfd503cb40cf460ee17edab2d5ff9c28e1",
+  "version": "0.12.35",
+  "datei": "app-0.12.35.asar",
+  "sha256": "97d2e55846771b5804dea4f0f259837731e8b31b0e8eb406f46ccf2a8d747abf",
   "electron": "33.4.11",
-  "datum": "2026-12-08T08:56:53Z",
-  "notizen": "Neues Design: Live-Werte als Planeten-Instrumente, Stufen als Planeten-Treppe, Kopfbild für die Orden, Logbuch an der Startrampe und „Dein Weg nach oben“ in der Wartung."
+  "datum": "2026-12-08T11:51:20Z",
+  "notizen": "Neues Design: Vergleich als Raketen-Rennen, Szene beim Flugschreiber, „So läuft deine Nacht“ bei der Nachtschicht und neue Symbole im Bordcheck."
 }
