@@ -1,8 +1,8 @@
 {
-  "version": "0.12.37",
-  "datei": "app-0.12.37.asar",
-  "sha256": "42ad20b769d90d0bae00fba44560e0ab1ffa6036bae50305fcb83a694e09652e",
+  "version": "0.12.38",
+  "datei": "app-0.12.38.asar",
+  "sha256": "d94842166071b220e933cd4d4ffc69dacff9e168117f55c8e7bd5c725e9a4929",
   "electron": "33.4.11",
-  "datum": "2026-12-08T12:05:14Z",
-  "notizen": "Neu: Vorher/Nachher. Nach jedem Tuning zeigt Drehmoment schwarz auf weiß, was es gebracht hat: Punkte, Temperatur und Bilder pro Sekunde, gemessen gegen dein eigenes Messrauschen."
+  "datum": "2026-12-09T11:20:54Z",
+  "notizen": "Repariert: 0.12.36 und 0.12.37 starteten nicht, die App lief auf der alten Version weiter. Jetzt kommen Staub-Wächter und Vorher/Nachher wirklich an. Klemmt ein Update, zeigt das Band das jetzt an."
 }
